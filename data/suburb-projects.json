@@ -1,0 +1,1426 @@
+{
+ "_about": "Curated list of verified, publicly published Alwan Painting projects grouped by suburb. Source: published records in the Supabase projects table (Project Map pins and service galleries) as of 2026-12-16. Coordinates and street addresses are intentionally NOT stored here. Edit this file, then run: node scripts/build-suburb-pages.mjs",
+ "audited": "2026-12-16",
+ "site": "https://alwanpainting.com.au",
+ "dedicated_page_min_projects": 1,
+ "suburb_pages": {
+  "Brunswick": {
+   "heading": "Exterior, Interior & House Painting Projects in Brunswick"
+  },
+  "Cheltenham": {
+   "heading": "Interior, Exterior & Shop Painting Projects in Cheltenham"
+  },
+  "Essendon": {
+   "heading": "Exterior & Interior Painting Projects in Essendon"
+  },
+  "Fitzroy": {
+   "heading": "Exterior & Interior Painting Projects in Fitzroy"
+  },
+  "Point Cook": {
+   "heading": "Exterior, Fence & Pool Deck Painting Projects in Point Cook"
+  },
+  "Strathmore": {
+   "heading": "Exterior Painting Projects in Strathmore"
+  }
+ },
+ "projects": [
+  {
+   "record_ids": [
+    42
+   ],
+   "suburb": "Altona",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-46-11.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    22
+   ],
+   "suburb": "Balaclava",
+   "work_label": "Exterior, interior, deck & window painting",
+   "tags": [
+    "exterior",
+    "interior",
+    "deck",
+    "windows"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_22-04-09.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    67
+   ],
+   "suburb": "Balaclava",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575179192-1b4ggv5wlow-13.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    26
+   ],
+   "suburb": "Brighton",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_22-04-22.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    41
+   ],
+   "suburb": "Brunswick",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-41-30.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    75
+   ],
+   "suburb": "Brunswick",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575995352-nrpwz5kz98-6.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    82
+   ],
+   "suburb": "Brunswick",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792576607655-w6arppsav4-photo_8_2026-10-21_20-50-27.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    88
+   ],
+   "suburb": "Brunswick",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792663974765-j2j9vhlzy4-photo_2026-10-22_21-11-06.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    101
+   ],
+   "suburb": "Brunswick",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_20-38-48.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    53
+   ],
+   "suburb": "Camberwell",
+   "work_label": "Interior & deck painting",
+   "tags": [
+    "interior",
+    "deck"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-03_20-54-43.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    56
+   ],
+   "suburb": "Camberwell",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-03_21-10-08.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    18
+   ],
+   "suburb": "Cheltenham",
+   "work_label": "Exterior & interior painting – new-build house",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_22-25-01.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    55
+   ],
+   "suburb": "Cheltenham",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-03_21-05-30.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    65
+   ],
+   "suburb": "Cheltenham",
+   "work_label": "Commercial painting – shop",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575064233-1z1phabzytv-10.jpg"
+   ],
+   "galleries": [
+    "/projects/commercial/shops.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    40
+   ],
+   "suburb": "Coburg",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-38-43.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    73
+   ],
+   "suburb": "Coburg",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575811343-06tt6erj37eb-photo_2026-05-12_17-28-19.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    17,
+    93
+   ],
+   "suburb": "Daylesford",
+   "work_label": "Interior & deck painting – house",
+   "tags": [
+    "interior",
+    "deck"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_22-18-07.jpg"
+   ],
+   "galleries": [
+    "/projects/deck/outdoor.html"
+   ],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    19
+   ],
+   "suburb": "Donvale",
+   "work_label": "Exterior & interior painting – new-build house",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_22-04-00.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    30
+   ],
+   "suburb": "Elsternwick",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_22-58-51.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    20
+   ],
+   "suburb": "Elwood",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_22-04-16.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    57
+   ],
+   "suburb": "Elwood",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-03_21-12-24.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    1
+   ],
+   "suburb": "Essendon",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "Complete exterior painting, including detailed preparation and restoration to enhance and protect this beautiful Essendon home",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-27_21-28-24.jpg",
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-27_21-28-12.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    50
+   ],
+   "suburb": "Essendon",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-01_00-06-24.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    51
+   ],
+   "suburb": "Essendon",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-01_00-10-33.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    52
+   ],
+   "suburb": "Essendon",
+   "work_label": "Exterior & roof painting",
+   "tags": [
+    "exterior",
+    "roof"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-01_00-14-03.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    60
+   ],
+   "suburb": "Essendon",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792574798661-fjsnfnn8rjm-5.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    62
+   ],
+   "suburb": "Essendon",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792574893180-lfc4g3ld4ss-2025-01-24.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    72
+   ],
+   "suburb": "Essendon",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575756307-7gphzp33onm-photo_2025-07-29_22-04-21.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    92
+   ],
+   "suburb": "Essendon",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792664209325-cfvlv7lmqud-photo_2026-10-22_21-15-58.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    3,
+    74
+   ],
+   "suburb": "Fitzroy",
+   "work_label": "Exterior & interior painting – house",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "Complete interior and exterior painting, including detailed surface preparation and professional finishing to refresh, protect and enhance the property.",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_18-41-47.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    45
+   ],
+   "suburb": "Fitzroy",
+   "work_label": "Exterior & fence painting",
+   "tags": [
+    "exterior",
+    "fence"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-52-52.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    46
+   ],
+   "suburb": "Fitzroy",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-56-18.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    47
+   ],
+   "suburb": "Fitzroy",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-59-59.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    48
+   ],
+   "suburb": "Fitzroy",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-01_00-01-45.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    84
+   ],
+   "suburb": "Fitzroy",
+   "work_label": "Painting with scaffolding access",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792576855947-1pd2svdmkwu-photo_2026-10-21_20-59-04.jpg"
+   ],
+   "galleries": [
+    "/projects/ewp/scaffolding.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    85
+   ],
+   "suburb": "Fitzroy",
+   "work_label": "Painting with scaffolding access",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792576925359-9jaghnoz5b5-photo_2026-10-21_21-01-45.jpg"
+   ],
+   "galleries": [
+    "/projects/ewp/scaffolding.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    61
+   ],
+   "suburb": "Fitzroy North",
+   "work_label": "Residential painting – apartments",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792574857924-7tppuzncwa3-2.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/apartments.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    68
+   ],
+   "suburb": "Fitzroy North",
+   "work_label": "Residential painting – apartments",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575220948-2jnbkuy5nxm-photo_2025-07-31_20-04-09.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/apartments.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    16
+   ],
+   "suburb": "Gisborne",
+   "work_label": "Exterior & window painting – house",
+   "tags": [
+    "exterior",
+    "windows"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_22-18-12.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    29
+   ],
+   "suburb": "Glen Iris",
+   "work_label": "Interior & fence painting",
+   "tags": [
+    "interior",
+    "fence"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_22-51-10.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    99
+   ],
+   "suburb": "Glenroy",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_19-43-19.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    9,
+    78
+   ],
+   "suburb": "Hastings",
+   "work_label": "Exterior & interior painting – shop",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_21-18-18.jpg"
+   ],
+   "galleries": [
+    "/projects/commercial/shops.html"
+   ],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    59
+   ],
+   "suburb": "Keilor",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-05_21-28-00.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    71
+   ],
+   "suburb": "Keilor",
+   "work_label": "Commercial painting – shop",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575647120-7e0p8qttdnl-photo_2025-07-29_22-04-19.jpg"
+   ],
+   "galleries": [
+    "/projects/commercial/shops.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    98
+   ],
+   "suburb": "Keilor Park",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_19-43-10.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    105
+   ],
+   "suburb": "Keilor Park",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_20-39-59.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    107
+   ],
+   "suburb": "Kew",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_20-39-44.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    27
+   ],
+   "suburb": "Malvern East",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_22-31-49.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    64
+   ],
+   "suburb": "Malvern East",
+   "work_label": "Residential painting – apartments",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575012548-xj68m6j2ex-7.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/apartments.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    49
+   ],
+   "suburb": "Moonee Ponds",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-01_00-03-42.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    106
+   ],
+   "suburb": "Morwell",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_20-39-51.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    54
+   ],
+   "suburb": "Oakleigh",
+   "work_label": "Exterior & interior painting, floor coating",
+   "tags": [
+    "exterior",
+    "interior",
+    "floor"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-03_21-04-29.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    4
+   ],
+   "suburb": "Pakenham",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_21-18-27.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    6
+   ],
+   "suburb": "Pascoe Vale",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_21-18-33.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    89
+   ],
+   "suburb": "Pascoe Vale",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792664018693-yhvpdkrdggb-photo_2026-10-22_21-11-13.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    8,
+    80
+   ],
+   "suburb": "Point Cook",
+   "work_label": "Exterior & interior painting – apartments",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_21-18-44.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/apartments.html"
+   ],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    36
+   ],
+   "suburb": "Point Cook",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-27-05.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    43
+   ],
+   "suburb": "Point Cook",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-49-01.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    44
+   ],
+   "suburb": "Point Cook",
+   "work_label": "Fence painting",
+   "tags": [
+    "fence"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-52-02.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    83
+   ],
+   "suburb": "Point Cook",
+   "work_label": "Deck restoration – pool deck",
+   "tags": [
+    "deck"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792576727250-yhjxjpszg2h-photo_2026-10-21_20-58-08.jpg"
+   ],
+   "galleries": [
+    "/projects/deck/pool.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    31
+   ],
+   "suburb": "Prahran",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_23-02-17.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    108
+   ],
+   "suburb": "Richmond",
+   "work_label": "Interior painting",
+   "tags": [
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_20-57-56.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    33
+   ],
+   "suburb": "South Yarra",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_23-02-11.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    76
+   ],
+   "suburb": "South Yarra",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792576058951-6g89ed37xs6-9.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    104
+   ],
+   "suburb": "Spotswood",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-26_20-40-06.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    12
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_21-18-56.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    14
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Exterior & roof painting",
+   "tags": [
+    "exterior",
+    "roof"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_21-19-02.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    25
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-28_21-18-39.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    37
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-31-50.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    38
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Exterior painting",
+   "tags": [
+    "exterior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-35-35.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    39
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Exterior & deck painting",
+   "tags": [
+    "exterior",
+    "deck"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-36-25.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    63
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Deck restoration – timber deck",
+   "tags": [
+    "deck"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792574955196-7swqv8c2q2-4.jpg"
+   ],
+   "galleries": [
+    "/projects/deck/timber.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    66
+   ],
+   "suburb": "Strathmore",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792575114411-y7u1t6u346l-18.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    34
+   ],
+   "suburb": "Toorak",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-29_23-09-36.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    58
+   ],
+   "suburb": "Werribee",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-10-03_21-35-45.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  },
+  {
+   "record_ids": [
+    90
+   ],
+   "suburb": "Werribee",
+   "work_label": "Residential painting – house",
+   "tags": [],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/1792664102374-pgja4z89lnr-photo_2026-10-22_21-11-20.jpg"
+   ],
+   "galleries": [
+    "/projects/residential/houses.html"
+   ],
+   "on_map": false
+  },
+  {
+   "record_ids": [
+    35
+   ],
+   "suburb": "Williamstown",
+   "work_label": "Exterior & interior painting",
+   "tags": [
+    "exterior",
+    "interior"
+   ],
+   "description": "",
+   "photos": [
+    "https://mckafemhcuxnxczbmxrn.supabase.co/storage/v1/object/public/project-images/photo_2026-09-30_23-28-53.jpg"
+   ],
+   "galleries": [],
+   "on_map": true
+  }
+ ],
+ "merged_duplicates": [
+  {
+   "id": 74,
+   "merged_into": 3,
+   "reason": "Duplicate of Fitzroy map project #3 (identical photo)."
+  },
+  {
+   "id": 78,
+   "merged_into": 9,
+   "reason": "Duplicate of Hastings map project #9 (identical photo; \"HASTING\" typo)."
+  },
+  {
+   "id": 80,
+   "merged_into": 8,
+   "reason": "Duplicate of Point Cook map project #8 (identical photo)."
+  },
+  {
+   "id": 93,
+   "merged_into": 17,
+   "reason": "Duplicate of Daylesford map project #17 (identical photo; gallery record had no suburb)."
+  }
+ ],
+ "not_listed_unverified": [
+  {
+   "id": 13,
+   "suburb_as_recorded": "STRATHMORE",
+   "reason": "Same photo is also published as an Essendon project (#81); suburb conflict."
+  },
+  {
+   "id": 15,
+   "suburb_as_recorded": "BERWICK",
+   "reason": "Same photo is also published as a Beaconsfield project (#79); suburb conflict."
+  },
+  {
+   "id": 24,
+   "suburb_as_recorded": "SALTWATER",
+   "reason": "\"Saltwater\" is not a Victorian suburb name (likely the Saltwater Coast estate), so the suburb cannot be confirmed without guessing."
+  },
+  {
+   "id": 69,
+   "suburb_as_recorded": "WILLIAMSTOWN",
+   "reason": "Same photo is also published as a Pascoe Vale project (#70); suburb conflict."
+  },
+  {
+   "id": 70,
+   "suburb_as_recorded": "PASCO VALE",
+   "reason": "Same photo is also published as a Williamstown project (#69); suburb conflict."
+  },
+  {
+   "id": 77,
+   "suburb_as_recorded": "",
+   "reason": "No suburb recorded."
+  },
+  {
+   "id": 79,
+   "suburb_as_recorded": "BEACONSFIELD",
+   "reason": "Same photo is also published as a Berwick project (#15); suburb conflict."
+  },
+  {
+   "id": 81,
+   "suburb_as_recorded": "ESSENDON",
+   "reason": "Same photo is also published as a Strathmore project (#13); suburb conflict."
+  },
+  {
+   "id": 86,
+   "suburb_as_recorded": "",
+   "reason": "No suburb and no photo recorded."
+  },
+  {
+   "id": 87,
+   "suburb_as_recorded": "",
+   "reason": "No suburb recorded."
+  },
+  {
+   "id": 91,
+   "suburb_as_recorded": "ESSENDON",
+   "reason": "Same photo is also published as a Strathmore project (#100); suburb conflict."
+  },
+  {
+   "id": 94,
+   "suburb_as_recorded": "",
+   "reason": "No suburb recorded."
+  },
+  {
+   "id": 100,
+   "suburb_as_recorded": "STRATHMORE",
+   "reason": "Same photo is also published as an Essendon project (#91); suburb conflict."
+  },
+  {
+   "id": 102,
+   "suburb_as_recorded": "FAIRFIELD",
+   "reason": "Same photo URL is also used by the Preston project (#103); suburb conflict."
+  },
+  {
+   "id": 103,
+   "suburb_as_recorded": "PRESTON",
+   "reason": "Same photo URL is also used by the Fairfield project (#102); suburb conflict."
+  }
+ ],
+ "review_notes": [
+  {
+   "id": 4,
+   "note": "Work type recorded as \"INTERIOR PAINTING12QA\"; published as interior painting, but please confirm the stray \"12QA\" text."
+  },
+  {
+   "id": 101,
+   "note": "Pin sits east of Lygon St (looks like Brunswick East); listed under the recorded suburb, Brunswick."
+  },
+  {
+   "id": 37,
+   "note": "Pin sits near Strathmore Heights; listed under the recorded suburb, Strathmore."
+  }
+ ]
+}
