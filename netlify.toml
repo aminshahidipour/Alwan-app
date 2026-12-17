@@ -4,3 +4,8 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# Lets Netlify Image CDN resize published project photos (thumbnails on the
+# suburb directory and suburb pages).
+[images]
+  remote_images = ['https://mckafemhcuxnxczbmxrn\.supabase\.co/storage/v1/object/public/project-images/.*']
